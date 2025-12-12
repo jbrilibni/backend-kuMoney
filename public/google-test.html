@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Google Sign-In Test</title>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script>
+      function handleCredentialResponse(response) {
+        console.log("Your Google ID Token:", response.credential);
+      }
+    </script>
+  </head>
+  <body>
+    <h2>Login dengan Google</h2>
+    <div
+      id="g_id_onload"
+      data-client_id="612730505511-v7bgeimki0i5qc1or776ekf4g1u6cb83.apps.googleusercontent.com"
+      data-callback="handleCredentialResponse"
+    ></div>
+    <div class="g_id_signin" data-type="standard"></div>
+  </body>
+</html> 

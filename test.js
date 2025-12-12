@@ -1,0 +1,1 @@
+console.log("Melca pacar jibril, Alma pacar jibril, Kesa pacar jibril,")
